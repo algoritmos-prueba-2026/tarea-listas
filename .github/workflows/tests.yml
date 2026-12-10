@@ -1,0 +1,22 @@
+name: Tests
+
+on: [push]
+
+jobs:
+  sumar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -std=c++17 test_sumar.cpp listas.cpp -o test_sumar && ./test_sumar
+
+  maximo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -std=c++17 test_maximo.cpp listas.cpp -o test_maximo && ./test_maximo
+
+  ordenado:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -std=c++17 test_ordenado.cpp listas.cpp -o test_ordenado && ./test_ordenado
